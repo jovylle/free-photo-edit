@@ -1,5 +1,7 @@
 # Free Photo Edit
 
+This repo is watched by l2t3.
+
 A self-hosted web app that edits photos from a typed instruction: upload one to five images, describe the change in Tagalog, English or Bisaya, and get an AI-edited image back with a before/after slider and a download button. One FastAPI process serves both the JSON API and the static UI, so there is no build step, no account system and no database server — state is a single SQLite file.
 
 ## Run it
